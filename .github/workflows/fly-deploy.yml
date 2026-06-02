@@ -2,13 +2,15 @@ name: Fly Deploy
 on:
   push:
     branches:
-      - main # Mude para 'master' se a sua branch principal do GitHub se chamar master
+      - main
 
 jobs:
   deploy:
     name: Deploy App
     runs-on: ubuntu-latest
     concurrency: deploy-group
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true # Força o uso do Node 24 para sumir o aviso
     steps:
       - uses: actions/checkout@v4
       
