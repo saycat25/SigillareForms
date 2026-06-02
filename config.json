@@ -1,0 +1,55 @@
+{
+  "discord_token": "",
+  "google_credentials_file": "credentials.json",
+  "check_interval_minutes": 5,
+  "formularios": [
+   {
+      "nome": "lore_makers",
+      "sheet_id": "1mN2arHUh4ZgBIrJDUObXTBeuC7ovglt9MaP4GShYSDs",
+      "canal_id": 1511137848047439973,
+      "descricao": "LORE MAKERS FORMULÁRIO atualizado"
+    },
+    {
+      "nome": "modelador",
+      "sheet_id": "1J82r0RQzEUoY76C_mg2HD-1lZhAuPqsXcK7njuC63SI",
+      "canal_id": 1511137935582564542,
+      "descricao": "MODELADOR FORMULÁRIO atualizado"
+    },
+    {
+      "nome": "builders",
+      "sheet_id": "1SFUVXUAhj1LwBHoo0o4qpGbaPLhiVFy5oUN6S0PsPok",
+      "canal_id": 1511137064955867238,
+      "descricao": "BUILDERS FORMULÁRIO atualizado"
+    },
+    {
+      "nome": "world_writer",
+      "sheet_id": "1YUh6PzvLgS0CXRzUu3CV217GW_LhMq5pIZccEyGaxjs",
+      "canal_id": 1511138139006177412,
+      "descricao": "WORLD WRITER FORMULÁRIO atualizado"
+    },
+    {
+      "nome": "programador",
+      "sheet_id": "1-ErTFuHyV13C_m5i_hu9v7ng8RvcICPKJVhJ7xyR-L4",
+      "canal_id": 1511138201895571659,
+      "descricao": "PROGRAMADOR FORMULÁRIO atualizado"
+    },
+    {
+      "nome": "balanceador",
+      "sheet_id": "1I6BF7YIqbhFZusUgXK4gS0QRVJUVNysnOo7tT0wCOaA",
+      "canal_id": 1511138278739542156,
+      "descricao": "BALANCEADOR FORMULÁRIO atualizado"
+    },
+    {
+      "nome": "staff",
+      "sheet_id": "1YkrCf0wHNbfLIIoubA_8w8wbmPajpm8QIN1rNNJZgA0",
+      "canal_id": 1511138326730772680,
+      "descricao": "Formulário De Staff atualizado"
+    },
+    {
+      "nome": "player",
+      "sheet_id": "1IjGJpQdZKGhr38H-knMjO-c83zZWhKkNB0B_gzun-wQ",
+      "canal_id": 1511156961658409000,
+      "descricao": "formulário de player"
+    }
+  ]
+}
