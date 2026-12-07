@@ -47,10 +47,21 @@ class DiscordBot(commands.Bot):
         await super().on_interaction(interaction)
 
     async def _handle_evaluation_button(self, interaction: discord.Interaction, custom_id: str):
-        parts = custom_id.split("_")
-        action = parts[0]
-        form_name = parts[1]
-        row_index = int(parts[2])
+        action, separator, payload = custom_id.partition("_")
+        if not separator or action not in {"approve", "reject"}:
+            await interaction.response.send_message("Ação de avaliação inválida.", ephemeral=True)
+            return
+
+        form_name, separator, raw_row_index = payload.rpartition("_")
+        if not separator or not form_name:
+            await interaction.response.send_message("Identificação do formulário inválida.", ephemeral=True)
+            return
+
+        try:
+            row_index = int(raw_row_index)
+        except ValueError:
+            await interaction.response.send_message("Identificação da resposta inválida.", ephemeral=True)
+            return
 
         form_config = self.config_loader.get_form_by_name(form_name)
         if not form_config:
@@ -79,7 +90,8 @@ class DiscordBot(commands.Bot):
                 await interaction.response.edit_message(embed=embed, view=None)
                 try:
                     await interaction.user.send(f"Você aprovou a resposta da linha {row_index} do formulário {form_name}.")
-                except: pass
+                except discord.HTTPException:
+                    logger.debug("Não foi possível enviar a confirmação por mensagem privada.")
             elif action == "reject":
                 class RejectModal(discord.ui.Modal, title="Motivo da Reprovação"):
                     reason = discord.ui.TextInput(label="Motivo", style=discord.TextStyle.paragraph, placeholder="Explique o motivo...", required=True, max_length=500)
