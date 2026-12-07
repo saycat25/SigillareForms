@@ -1,0 +1,13 @@
+{
+  "discord_token": "",
+  "google_credentials_file": "credentials.json",
+  "check_interval_minutes": 5,
+  "formularios": [
+    {
+      "nome": "Formulario exemplo",
+      "sheet_id": "SUBSTITUA_PELO_ID_DA_PLANILHA",
+      "canal_id": 0,
+      "descricao": "Edite esta descrição e configure o formulário."
+    }
+  ]
+}
